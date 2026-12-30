@@ -1,6 +1,6 @@
 # Unart Extern
 
-**Unart Extern** is a typeface. Featuring handmade letterforms it is good for headlines, posters, etc.
+**Unart Extern** is a typeface made by me, Maker88k. Featuring handmade letterforms it is good for headlines, posters, etc.
 
 ## Character Set & Features
 
