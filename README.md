@@ -1,11 +1,11 @@
 # Unart Extern
 
-**Unart Extern** is an expressive, hand-crafted display typeface designed by **Erik Olmo Raitmaer**. Featuring organic letterforms with a distinct human touch, it is ideal for headlines, posters, creative branding, and editorial titles.
+**Unart Extern** is a typeface. Featuring handmade letterforms it is good for headlines, posters, etc.
 
 ## Character Set & Features
 
 * **GF Latin Core Support:** Full coverage for Western, Central, and South-Eastern European languages (379 glyphs total).
-* **OpenType Features:** Includes localized forms (`locl`) for Catalan geminated L (`l·l` / `L·L`) and alternate caron forms (`caroncomb.alt`) for tall ascenders (`ď`, `ľ`, `ť`, `Ľ`).
+* **OpenType Features:** Includes localized forms (`locl`) for Catalan "l geminada" (`l·l` / `L·L`) and alternate caron forms (`caroncomb.alt`) for tall ascenders (`ď`, `ľ`, `ť`, `Ľ`).
 
 ### Character Sample
 
